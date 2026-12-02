@@ -1,0 +1,3 @@
+# Cloudflare Pages: transfer /download straight to the App Store and serve SPA routes.
+/download https://apps.apple.com/us/app/clause-ebook-reader/id6836090784 302
+/* /index.html 200
